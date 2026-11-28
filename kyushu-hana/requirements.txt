@@ -1,0 +1,11 @@
+streamlit>=1.40
+pandas
+folium
+streamlit-folium
+streamlit-calendar
+streamlit-js-eval
+supabase>=2.0
+exa-py>=2.0
+openai>=1.66
+pydantic>=2
+requests
